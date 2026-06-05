@@ -1,0 +1,340 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(36, 74, 105);
+}
+
+.one {
+    width: 100%;
+    height: 710px;
+    background-image: url(https://avatars.mds.yandex.net/i?id=b9c73adc16c680f615a71cf25d0a894a264a4747-3923189-images-thumbs&n=13);
+    background-size: cover;
+}
+
+.zipy1 {
+    width: 100%;
+    height: 70px;
+}
+
+.zippy {
+    margin-left: 15%;
+    width: 30%;
+    float: left;
+    color: white;
+}
+
+.home {
+    width: 55%;
+    float: left;
+    padding: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.si {
+    float: left;
+    text-decoration: none;
+    color: white;
+    margin-left: 3%;
+}
+
+.si :hover {
+    color: rgb(222, 179, 24);
+}
+
+.zipy2 {
+    margin-left: 15%;
+    width: 45%;
+    color: white;
+}
+
+.sm {
+    color: #ccc;
+}
+
+.but1 {
+    float: inline-start;
+    float: left;
+    width: 18%;
+    height: 35px;
+    margin-right: 0.5%;
+    background-color: rgb(255, 217, 0);
+    border: 1px solid rgb(255, 217, 0);
+    border-radius: 5px;
+}
+
+.but2 {
+    float: inline-start;
+    float: left;
+    width: 18%;
+    height: 35px;
+    margin-right: 0.5%;
+    background-color: rgb(70, 77, 101);
+    border: 1px solid rgb(70, 77, 101);
+    color: white;
+    border-radius: 5px;
+}
+
+.two {
+    width: 100%;
+    height: 710px;
+    background-color: white;
+}
+
+.welcome1 {
+    text-align: center;
+    width: 100%;
+    height: 80px;
+    padding: 20px;
+}
+
+.welcome2 {
+    margin-top: 3%;
+    text-align: center;
+    margin-left: 30%;
+    margin-right: 30%;
+    color: #4d4d4d;
+}
+
+.welcome3 {
+    margin-top: 2%;
+    margin-left: 32.5%;
+    margin-right: 30%;
+    width: 40%;
+    height: 440px;
+    background-color: white;
+}
+
+.one1 {
+    width: 30%;
+    float: left;
+
+}
+
+.two2 {
+    width: 30%;
+    float: left;
+}
+
+.three3 {
+    width: 30%;
+    float: left;
+}
+
+
+.ic {
+    width: 100%;
+    height: 50px;
+    padding: 10px;
+    margin-bottom: 3%;
+}
+
+.di1 {
+    margin-left: 9%;
+    width: 50px;
+    height: 50px;
+    float: left;
+    border-radius: 50px;
+    background-color: #4d4d4d;
+}
+
+.ss {
+    margin-top: 35%;
+    margin-left: 30%;
+    color: white;
+}
+
+.di2 {
+    margin-left: 23%;
+    width: 50px;
+    height: 50px;
+    float: left;
+    border-radius: 50px;
+    background-color: #4d4d4d;
+}
+
+.bb {
+    margin-top: 35%;
+    margin-left: 30%;
+    color: white;
+}
+
+.di3 {
+    margin-left: 23%;
+    width: 50px;
+    height: 50px;
+    float: left;
+    border-radius: 50px;
+    background-color: #4d4d4d;
+}
+.aa{
+    margin-top: 35%;
+    margin-left: 30%;
+    color: white;
+}
+
+.lo {
+    width: 100%;
+    text-align: center;
+}
+
+.ic2 {
+    width: 100%;
+}
+
+.but3 {
+    width: 25%;
+    margin-top: 2%;
+    margin-left: 4.5%;
+    height: 30px;
+    background-color: rgb(214, 214, 26);
+    border: 1px solid rgb(214, 214, 26);
+}
+
+.but4 {
+    width: 25%;
+    margin-top: 2%;
+    margin-left: 2%;
+    height: 30px;
+    background-color: rgb(56, 73, 111);
+    border: 1px solid rgb(56, 73, 111);
+    color: white;
+}
+
+.pro {
+    margin-left: 34%;
+}
+
+.three {
+    border-top: 1px solid #ccc;
+    width: 100%;
+    height: 710px;
+    background-image: url(https://avatars.mds.yandex.net/i?id=b04eb44354995dee555d340494dbe3b20f5caf29-16307300-images-thumbs&n=13);
+    background-size: cover;
+    padding: 50px;
+}
+
+.zippyt {
+    width: 100%;
+    height: 80px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.phot {
+    margin-left: 27%;
+    width: 60%;
+    float: left;
+    height: 580px;
+}
+
+.photoo {
+    width: 100%;
+    height: 120px;
+    margin-bottom: 3%;
+    text-align: center;
+    float: left;
+}
+
+.photo1 {
+    padding: 30px;
+    float: left;
+    width: 18%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    color: white;
+}
+.text{
+    float: left;
+    margin: 0;
+    text-align: center;
+    width: 100%;
+}
+
+.phot3 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    text-align: center;
+    float: left;
+}
+
+.four {
+    width: 100%;
+    height: 710px;
+    background-image: url(https://avatars.mds.yandex.net/i?id=493222d0904dccec0ce0ddc8c707b570_l-9100256-images-thumbs&n=13);
+    background-size: cover;
+}
+
+.li {
+    text-align: center;
+    width: 100%;
+    height: 70px;
+    padding: 20px;
+}
+
+.il {
+    margin-left: 31%;
+    margin-top: 2%;
+    width: 60%;
+    height: 400px;
+}
+.av{
+    width: 550px;
+    height: 500px;
+    border-radius: 10px;
+}
+
+.five {
+    width: 100%;
+    height: 710px;
+}
+
+.one5 {
+    width: 50%;
+    float: left;
+}
+
+.onee5 {
+    width: 100%;
+    height: 710px;
+}
+
+.two5 {
+    padding: 10px;
+    width: 50%;
+    height: 710px;
+    float: left;
+    background-color: rgb(247, 234, 88);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.nam {
+    height: 40px;
+    width: 50%;
+    border: 1px solid white;
+    border-radius: 5px;
+    margin-bottom: 2%;
+    outline: 0px solid #ccc;
+}
+
+.te {
+    height: 120px;
+    width: 50%;
+    border: 1px solid white;
+    border-radius: 5px;
+    outline: 0px solid #ccc;
+}
+
+.nam1 {
+    margin-top: 1%;
+    height: 40px;
+    width: 50%;
+    background-color: #232f57;
+    border: 1px solid #232f57;
+    border-radius: 5px;
+    color: white;
+}
